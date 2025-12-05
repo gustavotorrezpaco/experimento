@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "titulo": "Caída Libre",
+    "objetivo": "Observar cómo los objetos caen únicamente bajo la acción de la gravedad.",
+    "imagen": "https://i.imgur.com/wmrtV6N.jpg",
+    "materiales": [
+      "Pelota pequeña",
+      "Cinta métrica",
+      "Cronómetro"
+    ],
+    "procedimiento": "Soltar la pelota desde 2 metros y medir el tiempo de caída.",
+    "resultado_esperado": "El objeto acelera mientras cae.",
+    "imagen_resultado": "https://i.imgur.com/yxwQF31.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Péndulo Simple",
+    "objetivo": "Medir el periodo de oscilación de un péndulo simple.",
+    "imagen": "https://i.imgur.com/8nwXc1J.jpg",
+    "materiales": [
+      "Hilo",
+      "Arandela",
+      "Soporte",
+      "Cronómetro"
+    ],
+    "procedimiento": "Colgar la arandela con un hilo y medir 10 oscilaciones.",
+    "resultado_esperado": "El periodo depende de la longitud del hilo.",
+    "imagen_resultado": "https://i.imgur.com/BOu8vU9.png"
+  },
+  {
+    "id": 3,
+    "titulo": "Ley de Hooke",
+    "objetivo": "Comprobar la relación entre fuerza y elongación en un resorte.",
+    "imagen": "https://i.imgur.com/FXlY1s9.jpg",
+    "materiales": [
+      "Resorte",
+      "Pesas",
+      "Regla"
+    ],
+    "procedimiento": "Colgar pesas en el resorte y medir cuánto se estira.",
+    "resultado_esperado": "La elongación es proporcional a la fuerza aplicada.",
+    "imagen_resultado": "https://i.imgur.com/S6CPI7M.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Óptica: Reflexión",
+    "objetivo": "Observar cómo la luz se refleja en un espejo.",
+    "imagen": "https://i.imgur.com/fUVlO6F.jpg",
+    "materiales": [
+      "Espejo plano",
+      "Láser",
+      "Protractor"
+    ],
+    "procedimiento": "Apuntar el láser al espejo y medir el ángulo incidente y reflejado.",
+    "resultado_esperado": "El ángulo de incidencia es igual al de reflexión.",
+    "imagen_resultado": "https://i.imgur.com/lteJ0qd.png"
+  }
+]
